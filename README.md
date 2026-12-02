@@ -52,6 +52,8 @@ brew trust --cask evatiter/tap/sendblocker
 
 To remove a target app, choose the item with **✕** next to its name in the Target Apps list.
 
+**Right-click** the icon (or Control-click it) to open a menu with About SendBlocker, Launch at Login, Hide Menu Bar Icon, and Quit SendBlocker.
+
 ---
 
 ## Features
@@ -59,8 +61,8 @@ To remove a target app, choose the item with **✕** next to its name in the Tar
 - **Key swap** — Return ↔ Shift+Return (combinations with Command / Option / Control are not converted)
 - **Per-app targeting** — works only in the apps you register (nothing is converted when no app is registered)
 - **Enable / disable** — from Enabled in the menu. If target apps are registered, it is enabled automatically at launch
-- **Open at Login** — stays in sync with Login Items in System Settings
-- **Hide Menu Bar Icon** — hides the menu bar icon; conversion keeps working. To bring the icon back, launch SendBlocker again from the Finder
+- **Launch at Login** — from the right-click menu. Stays in sync with Login Items in System Settings
+- **Hide Menu Bar Icon** — from the right-click menu. Hides the menu bar icon; conversion keeps working. To bring the icon back, launch SendBlocker again from the Finder
 - **English / Japanese** — follows your system language
 
 ---
@@ -82,7 +84,7 @@ SendBlocker makes no network connections and does not record or store the keys y
 ## Uninstall
 
 - Installed with Homebrew: `brew uninstall --cask sendblocker` (to remove settings too: `brew uninstall --zap --cask sendblocker`)
-- Installed manually: quit SendBlocker and move `SendBlocker.app` to the Trash. To remove settings too, delete `~/Library/Application Support/SendBlocker/`
+- Installed manually: quit SendBlocker (right-click the icon → Quit SendBlocker) and move `SendBlocker.app` to the Trash. To remove settings too, delete `~/Library/Application Support/SendBlocker/`
 
 ---
 
