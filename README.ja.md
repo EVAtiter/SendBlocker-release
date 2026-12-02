@@ -52,6 +52,8 @@ brew trust --cask evatiter/tap/sendblocker
 
 対象アプリを外すには、「対象アプリ」の一覧でアプリ名の右の **✕** の項目を選びます。
 
+アイコンを**右クリック**（または control キーを押しながらクリック）すると、「SendBlockerについて」「ログイン時に起動」「メニューを隠す」「SendBlockerを終了」のメニューが開きます。
+
 ---
 
 ## 主な機能
@@ -59,8 +61,8 @@ brew trust --cask evatiter/tap/sendblocker
 - **キーの入れ替え** — Return ↔ Shift+Return（Command / Option / Control との組み合わせは変換しません）
 - **対象アプリの限定** — 登録したアプリでだけ動作します（1 つも登録していなければ変換しません）
 - **有効 / 無効の切り替え** — メニューの「有効」から。対象アプリを登録してあれば、起動時に自動で有効になります
-- **ログイン時に開く** — システム設定の「ログイン項目」と連動します
-- **メニューを隠す** — メニューバーのアイコンを隠します。隠しても動作し続けます。戻すには Finder から SendBlocker をもう一度起動します
+- **ログイン時に起動** — 右クリックのメニューから。システム設定の「ログイン項目」と連動します
+- **メニューを隠す** — 右クリックのメニューから。メニューバーのアイコンを隠します。隠しても動作し続けます。戻すには Finder から SendBlocker をもう一度起動します
 - **日本語 / 英語対応** — システムの言語に従います
 
 ---
@@ -82,7 +84,7 @@ brew trust --cask evatiter/tap/sendblocker
 ## アンインストール
 
 - Homebrew で入れた場合: `brew uninstall --cask sendblocker`（設定も消すときは `brew uninstall --zap --cask sendblocker`）
-- 手動で入れた場合: SendBlocker を終了し、`SendBlocker.app` をゴミ箱へ移動します。設定も消すときは `~/Library/Application Support/SendBlocker/` を削除します
+- 手動で入れた場合: SendBlocker を終了し（アイコンの右クリック →「SendBlockerを終了」）、`SendBlocker.app` をゴミ箱へ移動します。設定も消すときは `~/Library/Application Support/SendBlocker/` を削除します
 
 ---
 
